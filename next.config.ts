@@ -1,7 +1,6 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  output: "export", // for static hosting (optional — remove if deploying on Vercel)
 };
 
-export default nextConfig;
+module.exports = nextConfig;
